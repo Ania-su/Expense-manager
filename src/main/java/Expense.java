@@ -1,6 +1,6 @@
 import java.time.LocalDate;
 
-public abstract class Expense {
+public class Expense {
     protected String label;
     protected double amount;
     protected LocalDate date;
